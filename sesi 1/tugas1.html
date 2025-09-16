@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Website Grid</title>
+  <style>
+    /* RESET */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #f5faff;
+      color: #1a365d;
+    }
+
+    h2 {
+      margin: 20px 0 10px;
+      text-align: center;
+      color: #2b6cb0;
+    }
+
+    p {
+      margin-bottom: 20px;
+      text-align: center;
+      color: #334155;
+    }
+
+    /* MENU */
+    .menu {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+      background: #3182ce;
+      color: white;
+      text-align: center;
+    }
+    .menu div {
+      padding: 15px;
+      border: 1px solid #63b3ed;
+      cursor: pointer;
+    }
+    .menu div:hover {
+      background: #2b6cb0;
+    }
+
+    /* HERO SECTION */
+    .hero {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+      align-items: center;
+      padding: 40px;
+    }
+    .hero img {
+      width: 100%;
+      max-width: 300px;
+      border-radius: 8px;
+    }
+    .hero button {
+      background: #3182ce;
+      border: none;
+      color: white;
+      padding: 10px 20px;
+      border-radius: 5px;
+      margin-top: 10px;
+      cursor: pointer;
+    }
+    .hero button:hover {
+      background: #2b6cb0;
+    }
+
+    /* BIODATA */
+    .biodata {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 15px;
+      padding: 20px;
+    }
+    .biodata div {
+      background: #ebf8ff;
+      border: 1px solid #90cdf4;
+      border-radius: 8px;
+      text-align: center;
+      padding: 20px;
+      font-weight: bold;
+      color: #2c5282;
+    }
+
+    /* PORTOFOLIO */
+    .portfolio {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 20px;
+      padding: 20px;
+    }
+    .portfolio div {
+      background: #ebf8ff;
+      border: 1px solid #90cdf4;
+      border-radius: 8px;
+      text-align: center;
+      padding: 15px;
+    }
+    .portfolio img {
+      width: 100%;
+      max-width: 150px;
+      border-radius: 6px;
+    }
+
+    /* RESPONSIVE */
+    @media (max-width: 768px) {
+      .hero {
+        grid-template-columns: 1fr;
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Section 1: Menu -->
+  <div class="menu">
+    <div>Header</div>
+    <div>Biodata</div>
+    <div>Portofolio</div>
+  </div>
+
+  <!-- Section 2: Judul + Gambar -->
+  <div class="hero">
+    <div>
+      <h3>Selamat Datang di Website Saya</h3>
+      <p>Ini adalah contoh header dengan dua kolom. Kolom kiri berisi teks seperti ini.</p>
+      <button>Pelajari Lebih Lanjut</button>
+    </div>
+    <div>
+      <img src="https://via.placeholder.com/300" alt="Gambar Contoh">
+    </div>
+  </div>
+
+  <!-- Section 3: Biodata -->
+  <h2>About Me</h2>
+  <p>A brief introduction about myself</p>
+  <div class="biodata">
+    <div>Full Name</div>
+    <div>Education</div>
+    <div>Pekerjaan</div>
+    <div>Contact</div>
+    <div>Hobi</div>
+    <div>Alamat</div>
+  </div>
+
+  <!-- Section 4: Portofolio -->
+  <h2>Portofolio</h2>
+  <div class="portfolio">
+    <div><img src="https://via.placeholder.com/150" alt="Project 1"><br>Project 1</div>
+    <div><img src="https://via.placeholder.com/150" alt="Project 2"><br>Project 2</div>
+    <div><img src="https://via.placeholder.com/150" alt="Project 3"><br>Project 3</div>
+    <div><img src="https://via.placeholder.com/150" alt="Project 4"><br>Project 4</div>
+  </div>
+
+</body>
+</html>
